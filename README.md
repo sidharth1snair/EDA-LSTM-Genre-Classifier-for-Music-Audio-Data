@@ -101,7 +101,7 @@ The LSTM-based model demonstrates high accuracy in classifying music tracks into
 ## Acknowledgements
 
 - Special thanks to the open-source community for providing valuable resources and libraries.
-- Thanks to all contributors for their hard work and dedication.
+
 
 ---
 
